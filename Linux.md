@@ -1,16 +1,13 @@
-Passwords
+**Passwords**
 * Odroid: odroid 
 * Jetson: ubuntu 
 
-Hostnames are bound to change
+**Hostnames** (bound to change)
 * Jetson: tegra-ubuntu
 
 
-Wifi settings on odroid, if it doesn’t connect on boot
-[add image here]
 
-
-Connecting to odroid
+**Connecting to Jetson**
 
 ifconfig to find wlan2 ip of odroid -> ssh odroid@[IP] on local machine -> pw=odroid
 
@@ -21,7 +18,7 @@ scp odroid@[ip]:[path to file] [local path and name]
 http://wiki.ros.org/ROS/NetworkSetup
 
 
-Terminator keyboard shortcuts
+**Terminator keyboard shortcuts**
 
 Documentation: https://wiki.archlinux.org/index.php/Terminator 
 * Ctrl+shift+o, ctrl+shift+e to split window into panes
@@ -29,7 +26,7 @@ Documentation: https://wiki.archlinux.org/index.php/Terminator
 * Ctrl+tab to switch panes
 
 
-Git
+**Git**
 
 There is a loco-car repo for all the source code on our onboard computers. 
 * Learn git in 20 minutes: https://www.youtube.com/watch?v=Y9XZQO1n_7c 
@@ -39,7 +36,7 @@ There is a loco-car repo for all the source code on our onboard computers.
 
 To clone loco-car: git clone [loco-car.git] src 
 
-General workflow (w/ git cola)
+_General workflow (w/ git cola)_
 
 * Make some changes in catkin_ws/src directory
 * cd to catkin_ws/src
@@ -47,12 +44,13 @@ General workflow (w/ git cola)
 * Enter commit message (should reflect main idea of changes that were made), hit commit
 * git push to push to remote repo
 
-Workflow with only terminal: replace steps 3 and 4 with:
+_Workflow with only terminal: replace steps 3 and 4 with:_
 
 Git status to check changed/added files, git add [filename] or git add *  to stage files, git commit -m ‘[commit message’
 
 
-Other useful commands
+**Other useful commands**  
+
 * git checkout -b [branch name] Make new branch (usually for testing features)
 * git checkout [branch name] Ex. git checkout master 
 * Switch branches. Usually git doesn’t let you do this if you have uncommitted changes 
@@ -60,14 +58,23 @@ Other useful commands
 * Git branch -d [branch name] to delete branch locally
 * Git merge [branch1] : merges branch1 into current branch
 
-Jetson 
+**Jetson** 
 
 Read jetsonhacks.com for lots of info
 * Formatting SD card: http://www.jetsonhacks.com/2015/02/07/format-sd-card-ext4-nvidia-jetson-tk1/ 
 * They used this SD card: https://www.amazon.com/gp/product/B00AFTV3FC/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00AFTV3FC&linkCode=as2&tag=jetsonhacks-20&linkId=NUAGED2WHHHC4HPM 
 
+**Checking/Changing file ownership and permissions (try this if getting permission denied errors when trying to git pull or execute stuff)**
 
-Miscallaneous 
+* Do a ls -l in the parent directory to list all files/folders with their permissions and ownerships:
+* Notice that some folders are owned by root, and are in the root group rather than ubuntu, which will cause problems while doing stuff without superuser.
+* Next, first change the file ownership by doing a sudo chown -r ubuntu:ubuntu imu_odom slam_gmapping slam_karto utilities (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
+* In this case, the file permissions seem to be correct, if still having issues, try doing a sudo chmod 6755 -r  imu_odom slam_gmapping slam_karto utilities  (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
+* Do a ls -l again to verify that the file ownership/permissions have changed.
+* Try whatever you were trying to do again.
+
+
+**Miscellaneous**  
 
 * gedit [filename]& to open gedit window that’s not tied to current terminal 
 * df -h to check remaining disk space 
@@ -78,12 +85,8 @@ Miscallaneous
 * sudo shutdown -P now to shutdown  
 * Swap file creation: https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04 
 
-**Checking/Changing file ownership and permissions (try this if getting permission denied errors when trying to git pull or execute stuff)**
 
-* Do a ls -l in the parent directory to list all files/folders with their permissions and ownerships:
-* Notice that some folders are owned by root, and are in the root group rather than ubuntu, which will cause problems while doing stuff without superuser.
-* Next, first change the file ownership by doing a sudo chown -r ubuntu:ubuntu imu_odom slam_gmapping slam_karto utilities (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
-* In this case, the file permissions seem to be correct, if still having issues, try doing a sudo chmod 6755 -r  imu_odom slam_gmapping slam_karto utilities  (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
-* Do a ls -l again to verify that the file ownership/permissions have changed.
-* Try whatever you were trying to do again.
+
+**Wifi settings on odroid, if it doesn’t connect on boot**
+[add image here]
 
