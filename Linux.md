@@ -9,7 +9,7 @@
 
 **Connecting to Jetson**
 
-ifconfig to find wlan2 ip of odroid -> ssh odroid@[IP] on local machine -> pw=odroid
+ifconfig to find wlan2 ip of odroid -> _ssh ubuntu@[IP]_ or _ssh ubuntu@tegra-ubuntu_ on local machine -> pw=ubuntu
 
 Or hostname -I (that’s a capital i)
 
