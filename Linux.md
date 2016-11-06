@@ -78,3 +78,14 @@ http://askubuntu.com/questions/86822/how-can-i-copy-the-contents-of-a-folder-to-
 Or cp -R source dest  (R is for recursive)
 sudo shutdown -P now to shutdown  
 Swap file creation: https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04 
+
+Checking/Changing file ownership and permissions (try this if getting permission denied errors when trying to git pull or execute stuff)
+Do a ls -l in the parent directory to list all files/folders with their permissions and ownerships:
+
+Notice that some folders are owned by root, and are in the root group rather than ubuntu, which will cause problems while doing stuff without superuser.
+Next, first change the file ownership by doing a sudo chown -r ubuntu:ubuntu imu_odom slam_gmapping slam_karto utilities (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
+In this case, the file permissions seem to be correct, if still having issues, try doing a sudo chmod 6755 -r  imu_odom slam_gmapping slam_karto utilities  (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
+Do a ls -l again to verify that the file ownership/permissions have changed.
+
+Try whatever you were trying to do again.
+
