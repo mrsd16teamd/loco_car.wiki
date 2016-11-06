@@ -22,6 +22,7 @@ Robot_pose_ekf provides fusion of odometry data between wheel odometry (or scanm
 IMU odometry publisher (abandoned, for now) is in imu_odom/src/imu_odometry_publisher.cpp 
 
 **Robot_pose_ekf**
+
 Used to construct a better estimate of odometry from multiple odometry sensors. 
 Tutorial: https://chidambaramsethu.wordpress.com/2013/07/15/a-beginners-guide-to-the-the-ros-robot_pose_ekf-package/ 
 Remap /imu_data subscription topic? 
