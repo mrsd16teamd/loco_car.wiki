@@ -47,6 +47,10 @@ Our tf tree will most likely look like this one:
 
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/navstack1.png)
 
+Overall navigation stack architecture: 
+
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/navstack2.png)
+
 
 ###Robot_localization
 Ekf node
