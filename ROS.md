@@ -35,3 +35,10 @@ rqt_graph  to see node graph. Convenient for figuring out how system works
 Misc
 rostopic hz [topic_name] 
 roslaunch teleop_twist_joy teensy_teleop.launch
+
+rosdep install --from-paths [path to WORKSPACE src] --ignore-src --rosdistro=[ROSDISTRO] -y
+Ex. rosdep install --from-paths src --ignore-src --rosdistro=indigo -y
+
+
+AF_INET issue: http://answers.ros.org/question/163556/how-to-solve-couldnt-find-an-af_inet-address-for-problem/ 
+“Error while crawling issue” for roscd: http://answers.ros.org/question/76896/permission-denied-gvfs/ 
