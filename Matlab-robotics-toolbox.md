@@ -14,13 +14,11 @@
 * Plot timeseries on some times of data like IMU
 * Simulink
 * Can do PID control, state machine visualization and control
-
 * Matlab robotics toolbox -> has function to wrap angles between -pi and pi!
 * Simulink plant can have matlab functions inside
-
+* Automagically generate ROS nodes - choose ros as hardware implementation 
 
 **Unit testing in simulink**
 * ‘Processor in the loop’ feature to validate simulation
 * Can be tied to a requirement document for traceability.
 
-* Automagically generate ROS nodes - choose ros as hardware implementation 
