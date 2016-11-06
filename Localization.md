@@ -1,0 +1,30 @@
+AMCL (part of the navigation stack)
+http://wiki.ros.org/amcl 
+Need a map: run gmapping or hector slam, then “rosrun map_server map_saver” http://wiki.ros.org/map_server 
+When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.yaml
+
+Hector SLAM: http://wiki.ros.org/hector_slam?distro=indigo 
+For setup, I mainly followed this: https://hackaday.io/project/7284-oscar-omni-service-cooperative-assistant-robot/log/26164-first-foray-into-ros 
+Make sure to set up a tf static transform between base_frame and laser. (0 0 0 0 0 0) works for now. 
+I also changed odom_frame = default nav to odom_frame = default base_footprint
+ 
+Packages
+Hector_mapping: the SLAM node
+Publishes: map in form of nav_msgs/OccupancyGrid, estimated robot pose 
+A bunch of parameters to tweak
+Hector_map_server: “hector_map_server provides a service for retrieving the map, as well as for raycasting based obstacle queries (finds next obstacle in the map, given start and endpoint in any tf coordinate frame)”
+Sounds important… 
+Hector_geotiff: saves map and robot trajectory to geotiff image files
+Hector_trajectory_server: saves tf-based trajectories
+Hector_nav_msgs: contains messages and services used in hector_slam stack
+Hector_imu_attitude_to_tf: publishes roll/pitch from imu to tf
+Don’t really need this for car. 
+
+
+To publish odometry, set parameter “pub_odometry” to “true”. This is undocumented, but it works….
+http://answers.ros.org/question/104966/using-hector-mapping-for-odometry-with-amcl-for-localization-in-a-pre-given-map/ 
+
+
+Canonical Scan Matcher
+ROS package laser_scan_matcher: http://wiki.ros.org/laser_scan_matcher 
+Can provide standalone odometry with keyframe-based scan-to-scan matching (vs. Hector’s scan-to-map matching), but matching speed can be improved with other sensors (ex. IMU yaw)
