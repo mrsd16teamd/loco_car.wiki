@@ -11,6 +11,8 @@
 
 ifconfig to find wlan2 ip of odroid -> _ssh ubuntu@[IP]_ or _ssh ubuntu@tegra-ubuntu_ on local machine -> pw=ubuntu
 
+ssh [stuff] -X to use GUI applications like gedit on Jetson
+
 Or hostname -I (that’s a capital i)
 
 scp odroid@[ip]:[path to file] [local path and name]
