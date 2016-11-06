@@ -22,3 +22,16 @@ export sets environment variables in Linux.
 _
 [run whatever stuff you want]
 rosrun rviz rviz (visualize laserscan, set fixed\ frame to /laser for hokuyo testing)
+
+
+General ros notes
+rostopic echo [topic name] -c to echo without scrolling
+rosdep install --from-paths src --ignore-src --rosdistro indigo -y to install dependencies for everything
+rqt_graph  to see node graph. Convenient for figuring out how system works
+
+
+
+
+Misc
+rostopic hz [topic_name] 
+roslaunch teleop_twist_joy teensy_teleop.launch
