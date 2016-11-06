@@ -43,7 +43,9 @@ Only uses IMU to get orientation vector -> this won’t work for pure IMU integr
 * The /odom frame is the place where your robot is initialized, while the /map frame is the origin of your map. Those are usually NOT the same (except your robot is standing at the exact origin of your map when beeing initialized).
 * In general, hierarchy is world->map->odom
 
-Our tf tree will most likely look like this one:  [image here]
+Our tf tree will most likely look like this one:
+
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/navstack1.png)
 
 
 ###Robot_localization
