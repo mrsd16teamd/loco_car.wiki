@@ -1,4 +1,4 @@
-##AMCL (part of the navigation stack)
+###AMCL (part of the navigation stack)
 http://wiki.ros.org/amcl 
 Need a map: run gmapping or hector slam, then “rosrun map_server map_saver” http://wiki.ros.org/map_server 
 When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.yaml
