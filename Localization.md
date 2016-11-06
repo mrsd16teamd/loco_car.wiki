@@ -1,6 +1,6 @@
-###AMCL (part of the navigation stack)
+##AMCL (part of the navigation stack)
 
-##Launching AMCL
+###Launching AMCL
 1. SSH into Jetson, set up ROS_MASTER_URI, ROS_IP on Jetson and local machine
 2. On Jetson: _roslaunch loco amcl.launch_
 3. On local machine: _roslaunch loco rviz.launch_ (Launches rviz with config file to visualize AMCL stuff. This assumes that you have the latest loco_car repo on your computer)
