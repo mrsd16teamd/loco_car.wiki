@@ -25,4 +25,4 @@
     * edit /Applications/MATLAB_R2016a.app/toolbox/robotics/robotalgs/+robotics/PurePursuit.m
 * Inputs: path (set of coordinates), current pose
 * Parameters: desired linear velocity, maximum angular velocity, lookahead distance
-* Outputs: [v, omega] (linear and angular velocity)
+* Outputs: linear and angular velocity
