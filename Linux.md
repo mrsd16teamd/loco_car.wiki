@@ -14,7 +14,7 @@ Connecting to odroid
 
 ifconfig to find wlan2 ip of odroid -> ssh odroid@[IP] on local machine -> pw=odroid
 
-	Or hostname -I (that’s a capital i)
+Or hostname -I (that’s a capital i)
 
 scp odroid@[ip]:[path to file] [local path and name]
 
