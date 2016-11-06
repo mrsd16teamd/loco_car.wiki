@@ -1,22 +1,24 @@
-Linux stuff
 Passwords
-Odroid: odroid 
-Jetson: ubuntu 
-
+* Odroid: odroid 
+* Jetson: ubuntu 
 
 Hostnames are bound to change
-Jetson: tegra-ubuntu
+* Jetson: tegra-ubuntu
 
 
 Wifi settings on odroid, if it doesn’t connect on boot
-
+[add image here]
 
 
 Connecting to odroid
+
 ifconfig to find wlan2 ip of odroid -> ssh odroid@[IP] on local machine -> pw=odroid
+
 	Or hostname -I (that’s a capital i)
+
 scp odroid@[ip]:[path to file] [local path and name]
-http://wiki.ros.org/ROS/NetworkSetup
+
+[http://wiki.ros.org/ROS/NetworkSetup]
 
 
 Terminator keyboard shortcuts
