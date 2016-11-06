@@ -88,5 +88,4 @@ Read jetsonhacks.com for lots of info
 
 
 **Wifi settings on odroid, if it doesn’t connect on boot**
-[add image here]
-
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/odroid_wifi.png)
