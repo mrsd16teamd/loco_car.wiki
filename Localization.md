@@ -1,7 +1,11 @@
 ###AMCL (part of the navigation stack)
 http://wiki.ros.org/amcl 
+
 Need a map: run gmapping or hector slam, then “rosrun map_server map_saver” http://wiki.ros.org/map_server 
+
 When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.yaml
+
+Give it an initial pose estimate in rviz by clicking '2D pose estimate' on top toolbar and telling it approximately where it is. The localization estimate should converge after some movement. 
 
 ###Hector SLAM
 http://wiki.ros.org/hector_slam?distro=indigo 
