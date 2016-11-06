@@ -67,10 +67,12 @@ Read jetsonhacks.com for lots of info
 **Checking/Changing file ownership and permissions (try this if getting permission denied errors when trying to git pull or execute stuff)**
 
 * Do a ls -l in the parent directory to list all files/folders with their permissions and ownerships:
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/vpn_step1.png)
 * Notice that some folders are owned by root, and are in the root group rather than ubuntu, which will cause problems while doing stuff without superuser.
 * Next, first change the file ownership by doing a sudo chown -r ubuntu:ubuntu imu_odom slam_gmapping slam_karto utilities (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
 * In this case, the file permissions seem to be correct, if still having issues, try doing a sudo chmod 6755 -r  imu_odom slam_gmapping slam_karto utilities  (in other cases replace the usernames/folder names accordingly) (-r applies change recursively into folders within folders)
 * Do a ls -l again to verify that the file ownership/permissions have changed.
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/vpn_step1.png)
 * Try whatever you were trying to do again.
 
 
