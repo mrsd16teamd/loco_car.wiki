@@ -1,11 +1,18 @@
 ###AMCL (part of the navigation stack)
+
+##Launching AMCL
+1. SSH into Jetson, set up ROS_MASTER_URI, ROS_IP on Jetson and local machine
+2. On Jetson: roslaunch loco amcl.launch
+3. On local machine: roslaunch loco rviz.launch (Launches rviz with config file to visualize AMCL stuff. This assumes that you have the latest loco_car repo on your computer)
+4. Give it an initial pose estimate in rviz by clicking '2D pose estimate' on top toolbar and telling it approximately where it is. The localization estimate should converge after some movement. 
+
 http://wiki.ros.org/amcl 
 
 Need a map: run gmapping or hector slam, then “rosrun map_server map_saver” http://wiki.ros.org/map_server 
 
 When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.yaml
 
-Give it an initial pose estimate in rviz by clicking '2D pose estimate' on top toolbar and telling it approximately where it is. The localization estimate should converge after some movement. 
+
 
 ###Hector SLAM
 http://wiki.ros.org/hector_slam?distro=indigo 
