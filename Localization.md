@@ -14,7 +14,7 @@ When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.y
 
 
 
-###Hector SLAM
+##Hector SLAM
 http://wiki.ros.org/hector_slam?distro=indigo 
 For setup, I mainly followed this: https://hackaday.io/project/7284-oscar-omni-service-cooperative-assistant-robot/log/26164-first-foray-into-ros 
 Make sure to set up a tf static transform between base_frame and laser. (0 0 0 0 0 0) works for now. 
@@ -33,6 +33,6 @@ To publish odometry, set parameter “pub_odometry” to “true”. There's als
 http://answers.ros.org/question/104966/using-hector-mapping-for-odometry-with-amcl-for-localization-in-a-pre-given-map/ 
 
 
-###Canonical Scan Matcher
+##Canonical Scan Matcher
 ROS package laser_scan_matcher: http://wiki.ros.org/laser_scan_matcher 
 Can provide standalone odometry with keyframe-based scan-to-scan matching (vs. Hector’s scan-to-map matching), but matching speed can be improved with other sensors (ex. IMU yaw)
