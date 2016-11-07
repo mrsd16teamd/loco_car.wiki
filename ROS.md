@@ -47,7 +47,7 @@ __Other pointers__
 
 * C++ Style Guide: http://wiki.ros.org/CppStyleGuide
 * rostopic echo [topic name] -c to echo without scrolling
-* rosdep install --from-paths src --ignore-src --rosdistro indigo -y to install dependencies for everything
+* In catkin_ws: _rosdep install --from-paths src --ignore-src --rosdistro indigo -y_ to install dependencies for everything
 * rqt_graph  to see node graph. Convenient for figuring out how system works
 * rostopic hz [topic_name] 
 * roslaunch teleop_twist_joy teensy_teleop.launch
