@@ -26,7 +26,16 @@ You have to do this every time you open a new terminal. Hopefully at some point,
 If you’re confused about this stuff like I was: http://wiki.ros.org/ROS/EnvironmentVariables 
 export sets environment variables in Linux. 
 
+**Making a new node**
+1. Write c++ node. Refer to ETHZ best practices, as well as some of their code in https://github.com/ethz-asl/rotors_simulator/tree/master/rotors_control. For a simplified example of these practices, see our code for imu_odom/src/imu_odometry_publisher. 
+2. Put this code in src folder in appropriate directory. If it's a small node that performs a function specific to our robot, it should be in loco. 
+3. In CMakeLists.txt for directory, add __<build_depend>dependency_name</build_depend>__ and __<run_depend>dependency_name</run_depend>__ for everything the node depends on, if it's not there already.
+4. In package.xml for directory, add the same dependencies you added in step 3 to the part within __find_package(catkin REQUIRED COMPONENTS ....)__
 
+
+__Other pointers__
+* Test the node, perhaps with fake/simulated inputs with a fake data publisher or 'rostopic pub'. 
+* Make sure code has parameters (not hard-coded in c++) so that its behavior can be adjusted without recompiling. This can be done by making a launch file that reads parameters from a yaml file, then starts the node. 
 
 **General ros notes**
 
