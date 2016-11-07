@@ -45,6 +45,7 @@ __Other pointers__
 
 **General ros notes**
 
+* C++ Style Guide: http://wiki.ros.org/CppStyleGuide
 * rostopic echo [topic name] -c to echo without scrolling
 * rosdep install --from-paths src --ignore-src --rosdistro indigo -y to install dependencies for everything
 * rqt_graph  to see node graph. Convenient for figuring out how system works
