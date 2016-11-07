@@ -33,6 +33,7 @@ export sets environment variables in Linux.
 3. In CMakeLists.txt for directory, add build_depend and run_depend for everything the node depends on, if it's not there already.
 4. In package.xml for directory, add the same dependencies you added in step 3 to the part within find_package(catkin REQUIRED COMPONENTS ....)
 5. Declare a c++ executable in package.xml ex: 
+
      add_executable(old_odometry_publisher src/old_odometry_publisher.cpp)
 target_link_libraries(old_odometry_publisher ${catkin_LIBRARIES})
 
