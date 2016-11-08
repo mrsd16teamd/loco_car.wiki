@@ -38,7 +38,8 @@ export sets environment variables in Linux.
 
      add_executable(old_odometry_publisher src/old_odometry_publisher.cpp)
 target_link_libraries(old_odometry_publisher ${catkin_LIBRARIES})
-6. Do final tests on node, including tests within robot system. Make sure node is documented in wiki.
+6. Do final tests on node, including tests within robot system. 
+7. Commit and push to team repo. Refer to git workflow in Linux section. Make sure node is documented in wiki.
 
 
 __Other pointers__
