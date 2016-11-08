@@ -1,6 +1,7 @@
 **Best practices**
 * ETH Zurich’s ROS best practices: https://github.com/ethz-asl/ros_best_practices/wiki 
 * C++ Style Guide: http://wiki.ros.org/CppStyleGuide
+* Auto-formatting for ROS code! : https://github.com/davetcoleman/roscpp_code_format
 
 **Commonly used launch files**
 
