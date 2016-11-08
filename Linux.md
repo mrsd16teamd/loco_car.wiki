@@ -54,10 +54,11 @@ Git status to check changed/added files, git add [filename] or git add *  to sta
 
 * git checkout -b [branch name] Make new branch (usually for testing features)
 * git checkout [branch name] Ex. git checkout master 
-* Switch branches. Usually git doesn’t let you do this if you have uncommitted changes 
-* Clone, status
-* Git branch -d [branch name] to delete branch locally
-* Git merge [branch1] : merges branch1 into current branch
+     * Switch branches. Usually git doesn’t let you do this if you have uncommitted changes 
+* clone, status
+* git branch -d [branch name] to delete branch locally
+* git merge [branch1] : merges branch1 into current branch
+* gitk to show history of commits, branches
 
 **Jetson** 
 
