@@ -1,4 +1,4 @@
-Primary function: Convert geometry_Twist/msgs to motor control commands.
+Primary function: Convert geometry_msgs/Twist to motor control commands.
 
 References: 
 * ROS Ackermann Interest Group: http://wiki.ros.org/Ackermann%20Group
