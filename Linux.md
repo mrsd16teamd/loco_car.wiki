@@ -87,7 +87,9 @@ Read jetsonhacks.com for lots of info
 * Or cp -R source dest  (R is for recursive)
 * sudo shutdown -P now to shutdown  
 * Swap file creation: https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04 
-
+* diff [file or directory1] [file or directory2] to compare files/folders
+     * -r to compare recursively
+     * Meld is a GUI for this: http://meldmerge.org/
 
 
 **Wifi settings on odroid, if it doesn’t connect on boot**
