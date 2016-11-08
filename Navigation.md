@@ -56,3 +56,11 @@ Overall navigation stack architecture:
 Ekf node
 Subscribes to tf, imu
 Published nav_msgs/Odometry 
+
+###Notes from 'Learning ROS' book###
+* global navigation is used to create paths for a goal in the map or a far-off distance
+* local navigation is used to create paths in the nearby distances and avoid obstacles; for example, a sqquare window of 4x4 meters around the robot
+* separate costmaps for global and local navigation, with parameters editables in costmap_common_params.yaml, global_costmap_params.yaml, local_costmap_params.yaml
+
+
+
