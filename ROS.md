@@ -55,5 +55,5 @@ __Other pointers__
 * roslaunch teleop_twist_joy teensy_teleop.launch
 * rosdep install --from-paths [path to WORKSPACE src] --ignore-src --rosdistro=[ROSDISTRO] -y (ex. rosdep install --from-paths src --ignore-src --rosdistro=indigo -y)
 * AF_INET issue: http://answers.ros.org/question/163556/how-to-solve-couldnt-find-an-af_inet-address-for-problem/ 
-“Error while crawling issue” for roscd: http://answers.ros.org/question/76896/permission-denied-gvfs/ 
+* “Error while crawling issue” for roscd: http://answers.ros.org/question/76896/permission-denied-gvfs/ 
 * Extracting bag file data: http://answers.ros.org/question/9102/how-to-extract-data-from-bag/?answer=63877#post-id-63877
