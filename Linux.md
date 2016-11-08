@@ -33,6 +33,7 @@ There is a loco-car repo for all the source code on our onboard computers.
 * Tutorial: https://www.atlassian.com/git/tutorials/comparing-workflows/ 
 * In-depth explanation: https://codewords.recurse.com/issues/two/git-from-the-inside-out 
 * List of commands: https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html 
+* Guidelines for writing useful commit messages: http://chris.beams.io/posts/git-commit/
 
 To clone loco-car: git clone [loco-car.git] src 
 
