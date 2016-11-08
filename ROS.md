@@ -2,6 +2,7 @@
 * ETH Zurich’s ROS best practices: https://github.com/ethz-asl/ros_best_practices/wiki 
 * C++ Style Guide: http://wiki.ros.org/CppStyleGuide
 * Auto-formatting for ROS code! : https://github.com/davetcoleman/roscpp_code_format
+     * command+shift+k to autoformat in atom
 
 **Commonly used launch files**
 
