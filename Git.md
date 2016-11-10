@@ -1,4 +1,3 @@
-**Git**
 
 There is a loco-car repo for all the source code on our onboard computers. 
 * Learn git in 20 minutes: https://www.youtube.com/watch?v=Y9XZQO1n_7c 
