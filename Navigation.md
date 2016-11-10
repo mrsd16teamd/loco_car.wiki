@@ -62,5 +62,8 @@ Published nav_msgs/Odometry
 * local navigation is used to create paths in the nearby distances and avoid obstacles; for example, a sqquare window of 4x4 meters around the robot
 * separate costmaps for global and local navigation, with parameters editables in costmap_common_params.yaml, global_costmap_params.yaml, local_costmap_params.yaml
 
-
-
+###teb_local_planner
+* Source code: https://github.com/rst-tu-dortmund/teb_local_planner
+* Tutorial source code: https://github.com/rst-tu-dortmund/teb_local_planner_tutorials
+* input: /odom, /scan, /tf, /map; output: /cmd_vel
+* roslaunch teb_local_planner_tutorial robot_carlike_in_stage.launch will give a demonstration of the path planner using stage simulator for inputs. Given a navigation goal point in rviz, global path and local path will be created. It is also capable of avoiding unknown obstacles (tested by shifting the maze in stage).
