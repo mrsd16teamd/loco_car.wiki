@@ -37,6 +37,12 @@ There is a loco-car repo for all the source code on our onboard computers.
 
 To clone loco-car: git clone [loco-car.git] src 
 
+_Troubleshooting_
+* Broken .git objects: http://stackoverflow.com/questions/11706215/how-to-fix-git-error-object-file-is-empty
+* SSH authentication (so you don't have to type in username, password each time): 
+     * https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+     * http://stackoverflow.com/questions/11200237/how-do-i-get-git-to-default-to-ssh-and-not-https-for-new-repositories
+
 _General workflow (w/ git cola)_
 
 * Make some changes in catkin_ws/src directory
