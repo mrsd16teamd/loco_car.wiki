@@ -17,6 +17,13 @@ scp odroid@[ip]:[path to file] [local path and name]
 
 http://wiki.ros.org/ROS/NetworkSetup
 
+**Qt Creator**
+
+Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://www.ciencia-explicada.com/2014/12/ros-how-to-develop-catkin-packages-from-an-ide.html
+
+* https://github.com/ros-industrial/ros_qtc_plugin/wiki/1.-How-to-Install-(Users)
+* http://wiki.ros.org/IDEs#QtCreator
+
 
 **Terminator keyboard shortcuts**
 
@@ -41,11 +48,6 @@ Read jetsonhacks.com for lots of info
 * Do a ls -l again to verify that the file ownership/permissions have changed.
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/vpn_step1.png)
 * Try whatever you were trying to do again.
-
-**Qt Creator**
-
-Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://www.ciencia-explicada.com/2014/12/ros-how-to-develop-catkin-packages-from-an-ide.html
-
 
 **Miscellaneous**  
 
