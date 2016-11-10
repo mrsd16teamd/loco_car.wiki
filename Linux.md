@@ -83,6 +83,10 @@ Read jetsonhacks.com for lots of info
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/vpn_step1.png)
 * Try whatever you were trying to do again.
 
+**Qt Creator**
+
+Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://www.ciencia-explicada.com/2014/12/ros-how-to-develop-catkin-packages-from-an-ide.html
+
 
 **Miscellaneous**  
 
@@ -97,7 +101,6 @@ Read jetsonhacks.com for lots of info
 * diff [file or directory1] [file or directory2] to compare files/folders
      * -r to compare recursively
      * Meld is a GUI for this: http://meldmerge.org/
-
 
 **Wifi settings on odroid, if it doesn’t connect on boot**
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/odroid_wifi.png)
