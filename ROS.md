@@ -58,6 +58,7 @@ __Other pointers__
 * rostopic echo -p [topic_name] to output data in matlab-readable format. Just copy and paste
 * roslaunch teleop_twist_joy teensy_teleop.launch
 * rosdep install --from-paths [path to WORKSPACE src] --ignore-src --rosdistro=[ROSDISTRO] -y (ex. rosdep install --from-paths src --ignore-src --rosdistro=indigo -y)
+* Another thing to do when getting cmake dependency errors: sudo apt-get install ros-indigo-[whatever package you didn't have, with underscores replaced with dashes]
 * AF_INET issue: http://answers.ros.org/question/163556/how-to-solve-couldnt-find-an-af_inet-address-for-problem/ 
 * “Error while crawling issue” for roscd: http://answers.ros.org/question/76896/permission-denied-gvfs/ 
 * Extracting bag file data: http://answers.ros.org/question/9102/how-to-extract-data-from-bag/?answer=63877#post-id-63877
