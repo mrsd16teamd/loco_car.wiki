@@ -39,4 +39,4 @@ Can provide standalone odometry with keyframe-based scan-to-scan matching (vs. H
 
 
 ##Cartographer
-Want to try cartographer: steps for installation are a bit weird. https://google-cartographer-ros.readthedocs.io/en/latest/ 
+Want to try cartographer: steps for installation are a bit weird. https://google-cartographer-ros.readthedocs.io/en/latest/#cartographer-ros-integration
