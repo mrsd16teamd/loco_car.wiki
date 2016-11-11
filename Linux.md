@@ -37,7 +37,11 @@ Current set of scripts:
 
 * rosip : set ROS_MASTER_URI and ROS_IP
 
-To make your own: https://help.ubuntu.com/community/Beginners/BashScripting
+_Helpful links_
+
+* https://help.ubuntu.com/community/Beginners/BashScripting
+* http://www.uccs.edu/~ahitchco/grep/
+* http://www.panix.com/~elflord/unix/grep.html
 
 **Terminator keyboard shortcuts**
 
