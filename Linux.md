@@ -44,6 +44,7 @@ _Helpful links_
 * http://www.panix.com/~elflord/unix/grep.html
 * https://help.ubuntu.com/lts/serverguide/network-configuration.html
 * http://manpages.ubuntu.com/manpages/trusty/man1/nmcli.1.html
+* http://ryanstutorials.net/linuxtutorial/grep.php
 
 **Terminator keyboard shortcuts**
 
