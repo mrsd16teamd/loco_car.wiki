@@ -36,3 +36,7 @@ http://answers.ros.org/question/104966/using-hector-mapping-for-odometry-with-am
 ##Canonical Scan Matcher
 ROS package laser_scan_matcher: http://wiki.ros.org/laser_scan_matcher 
 Can provide standalone odometry with keyframe-based scan-to-scan matching (vs. Hector’s scan-to-map matching), but matching speed can be improved with other sensors (ex. IMU yaw)
+
+
+##Cartographer
+Want to try cartographer: steps for installation are a bit weird. https://google-cartographer-ros.readthedocs.io/en/latest/ 
