@@ -51,7 +51,7 @@ __Other pointers__
 **General ros notes**
 
 * rostopic echo [topic name] -c to echo without scrolling
-* In catkin_ws: _rosdep install --from-paths src --ignore-src --rosdistro indigo -y_ to install dependencies for everything
+* In catkin_ws: **rosdep install --from-paths src --ignore-src --rosdistro indigo -y** to install dependencies for everything
 * rosrun rqt_logger_level rqt_logger_level to set logger levels with GUI
 * rqt_graph  to see node graph. Convenient for figuring out how system works
 * rostopic hz [topic_name] 
