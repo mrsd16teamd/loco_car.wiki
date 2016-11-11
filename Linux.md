@@ -24,6 +24,18 @@ Qt Creator is an IDE. You can set it up with your catkin workspace by following 
 * https://github.com/ros-industrial/ros_qtc_plugin/wiki/1.-How-to-Install-(Users)
 * http://wiki.ros.org/IDEs#QtCreator
 
+**Bash scripts**
+
+Utility scripts are currently in loco/scripts. To set them up:
+
+1. In loco/scripts, "chmod +x [script name]" to make them executable.
+2. Add "export PATH=$PATH:/home/parallels/ros/src/loco/scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros" with whatever your workspace is called. 
+3. Open a new terminal or "source ~/.bashrc"
+4. Type in command (ex. "rosip")
+
+Current set of scripts:
+
+* rosip : set ROS_MASTER_URI and ROS_IP
 
 **Terminator keyboard shortcuts**
 
