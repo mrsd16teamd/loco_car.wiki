@@ -37,6 +37,8 @@ Current set of scripts:
 
 * rosip : set ROS_MASTER_URI and ROS_IP
 
+To make your own: https://help.ubuntu.com/community/Beginners/BashScripting
+
 **Terminator keyboard shortcuts**
 
 Documentation: https://wiki.archlinux.org/index.php/Terminator 
