@@ -62,3 +62,5 @@ __Other pointers__
 * AF_INET issue: http://answers.ros.org/question/163556/how-to-solve-couldnt-find-an-af_inet-address-for-problem/ 
 * “Error while crawling issue” for roscd: http://answers.ros.org/question/76896/permission-denied-gvfs/ 
 * Extracting bag file data: http://answers.ros.org/question/9102/how-to-extract-data-from-bag/?answer=63877#post-id-63877
+* "ERROR: the following packages/stacks could not have their rosdep keys resolved
+to system dependencies" : https://github.com/mikepurvis/ros-install-osx/issues/9
