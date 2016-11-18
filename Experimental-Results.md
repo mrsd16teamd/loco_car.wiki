@@ -1,11 +1,11 @@
 ### Chassis Parameters
 
-* wheel base (front to rear wheels) = 0.255m
-* wheel width = 0.175m 
-* mass = 2622g
-* front wheels to COM = 0.135m
+* Wheelbase (front to rear wheels) = 0.255m
+* Wheel width = 0.175m 
+* Mass = 2622g
+* Front wheels to COM = 0.135m
 * COM to rear wheels = 0.122m
-* footprint = 0.3m x 0.43m
+* Footprint = 0.3m x 0.43m
 * Lidar scanning plane: 0.127m
 * Robot height = 0.145m
 
