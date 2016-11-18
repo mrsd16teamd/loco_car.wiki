@@ -18,11 +18,9 @@
     2. open _accurate.slx
     3. run model
 
-##Pure Pursuit Controller
-* https://www.mathworks.com/help/robotics/ug/pure-pursuit-controller.html
-* Some MATLAB files to look at (enter these matlab commands in matlab console):
-    * edit PathFollowingControllerExample
-    * edit /Applications/MATLAB_R2016a.app/toolbox/robotics/robotalgs/+robotics/PurePursuit.m
-* Inputs: path (set of coordinates), current pose
-* Parameters: desired linear velocity, maximum angular velocity, lookahead distance
-* Outputs: linear and angular velocity
+##Gazebo Simulation
+* Modified based on MIT racecar simulator.
+    1. Model Gazebo world based on our lab space
+    2. Dettach racecar package from using simulator
+    3. Modified servo_command.py to work with our ROS setup
+    4. Created launch file for integrating simulation with other subsystems
