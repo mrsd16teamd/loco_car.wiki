@@ -11,8 +11,11 @@
 
 ### ESC Parameters
 **PWM signal - Real Velocity Relationship**
+
 PWM = 20.08v + 1527.06
+
 Vmin = 0.3 m/s, Vmax = 2m/s (Tested Range)
+
 * [ESC speed test results](https://drive.google.com/drive/u/0/folders/0B9h_z3zQcjADY3ZsSXYyNl9vZ1E)
 
 
