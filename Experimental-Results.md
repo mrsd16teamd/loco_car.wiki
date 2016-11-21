@@ -8,7 +8,7 @@
 * Footprint = 0.3m x 0.43m
 * Lidar scanning plane: 0.127m
 * Robot height = 0.145m
-* Rotational inertia about z-axis (origin at com): 1/12 x 2.622kg x (0.255^2+0.175^2) = .020899525 kg x m^2
+* Rotational inertia about z-axis (origin at com): 1/12 x 2.622kg x (0.255^2+0.175^2) = .020899525 [kg x m^2]
 ### ESC Parameters
 **PWM signal - Real Velocity Relationship:** PWM = 20.08v + 1527.06
 
