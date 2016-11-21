@@ -1,4 +1,7 @@
 ### Hokuyo lidar
+
+*If you get weird errors:* power off, and on again. 
+
 * rosrun urg_node urg_node /dev/ttyACM0
 * try laser filtering package later : http://wiki.ros.org/laser_pipeline 
 
