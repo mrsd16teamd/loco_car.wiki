@@ -5,6 +5,7 @@
 * Mass = 2622g
 * Front wheels to COM = 0.135m
 * COM to rear wheels = 0.122m
+* Kinetic friction coefficient: 0.36971310263 ~ 0.38917168698 
 * Footprint = 0.3m x 0.43m
 * Lidar scanning plane: 0.127m
 * Robot height = 0.145m
