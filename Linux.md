@@ -2,8 +2,12 @@
 * Odroid: odroid 
 * Jetson: ubuntu 
 
+Router website: 192.168.1.1
+Password: loco_car
+
 **Hostnames** (bound to change)
 * Jetson: tegra-ubuntu
+* Odroid: loco-odroid
 
 **Connecting to Jetson**
 
