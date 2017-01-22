@@ -34,9 +34,9 @@ export sets environment variables in Linux.
 
 1. Write c++ node. Refer to ETHZ best practices, as well as some of their code in https://github.com/ethz-asl/rotors_simulator/tree/master/rotors_control. For a simplified example of these practices, see our code for imu_odom/src/imu_odometry_publisher. 
 2. Put this code in src folder in appropriate directory. If it's a small node that performs a function specific to our robot, it should be in loco. 
-3. In CMakeLists.txt for directory, add build_depend and run_depend for everything the node depends on, if it's not there already.
-4. In package.xml for directory, add the same dependencies you added in step 3 to the part within find_package(catkin REQUIRED COMPONENTS ....)
-5. Declare a c++ executable in package.xml. For example: 
+3. In package.xml for package, add build_depend and run_depend for everything the node depends on, if it's not there already.
+4. In CMakeLists.txt for package, add the same dependencies you added in step 3 to the part within find_package(catkin REQUIRED COMPONENTS ....)
+5. Declare a c++ executable in CMakeLists.txt. For example: 
 
      add_executable(old_odometry_publisher src/old_odometry_publisher.cpp)
 target_link_libraries(old_odometry_publisher ${catkin_LIBRARIES})
