@@ -1,12 +1,14 @@
 **Passwords**
 * Odroid: odroid 
-* Jetson: ubuntu 
+* Jetson TK1: ubuntu 
+* Jetson TX1: ubuntu
 
 Router website: 192.168.1.1
 Password: loco_car
 
 **Hostnames** (bound to change)
-* Jetson: tegra-ubuntu
+* Jetson TK1: tegra-ubuntu
+* Jetson TX1: tx1
 * Odroid: loco-odroid
 
 **Connecting to Jetson**
