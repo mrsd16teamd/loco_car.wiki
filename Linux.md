@@ -92,3 +92,15 @@ Read jetsonhacks.com for lots of info
 
 **Wifi settings on odroid, if it doesn’t connect on boot**
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/odroid_wifi.png)
+
+**udev rules**
+Follow instructions laid out here:
+https://www.clearpathrobotics.com/2015/01/udev/
+
+Currently we have the following mappings:
+imu -> /dev/imu
+vesc -> /dev/vesc
+USB hokuyo lidar -> /dev/hokuyo
+teensy -> /dev/teensy
+
+
