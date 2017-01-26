@@ -58,7 +58,39 @@ In this case, the -r 20 argument makes it publish at a constant rate of 20Hz, th
 
 This will cause the wheel to spin at -200 RPM, given that the VESC motor params have be set correctly with the BLDC_Tool.
 
+Servo command:
 
-**TODO: Odom from VESC**
+rostopic pub -r 20 /commands/servo/position -- std_msgs/Float64 45
+
+**servo command value range is still unknown...**
+
+
+**WIP: Odom from VESC**
+
+`roslaunch vesc_ackermann vesc_to_odom_node.launch`
+
+Launch will fail, as we need to specify 5 rosparams:
+* speed_to_erpm_gain
+* speed_to_erpm_offset
+* steering_angle_to_servo_gain
+* steering_angle_to_servo_offset
+* wheelbase
+
+These can be set manually via CLI by running:  
+`rosparam set speed_to_erpm_gain -1800`
+
+erpm gain of -1800 is what the VESC + MST is currently tuned for.
+offset should be 0, may go back to investigate whether we can use this to account for steady-state error
+
+**TODO: set the rosparams from the .launch file, using a .xml list**
+
+once these params are set, the node should launch properly. The node publishes on the /odom topic a nav_msgs/Odometry message.
+
+If you echo it, it will be empty, until you publish on BOTH the /commands/motor/speed and /commands/servo/position topics.
+
+It will then publish a transform from /base_link to /odom.
+
+`rostopic echo /odom --noarr`
+
 
 
