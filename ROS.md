@@ -9,6 +9,8 @@
 * loco amcl.launch
 * loco hector_slam.launch
 * loco odometry.launch
+* roslaunch teleop_twist_joy teensy_teleop.launch 
+
 
 **Running rviz on local machine** 
 
