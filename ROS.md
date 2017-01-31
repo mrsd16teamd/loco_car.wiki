@@ -55,6 +55,7 @@ __Other pointers__
 * rostopic echo [topic name] -c to echo without scrolling
 * In catkin_ws: **rosdep install --from-paths src --ignore-src --rosdistro indigo -y** to install dependencies for everything
 * rosrun rqt_logger_level rqt_logger_level to set logger levels with GUI
+* rqt message publisher to publish test messages, ex. for cmd_vel
 * rqt_graph  to see node graph. Convenient for figuring out how system works
 * rostopic hz [topic_name] 
 * rostopic echo -p [topic_name] to output data in matlab-readable format. Just copy and paste
