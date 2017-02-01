@@ -35,13 +35,14 @@ Qt Creator is an IDE. You can set it up with your catkin workspace by following 
 Utility scripts are currently in loco/scripts. To set them up:
 
 1. In loco/scripts, "chmod +x [script name]" to make them executable.
-2. Add "export PATH=$PATH:/home/parallels/ros/src/loco/scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros" with whatever your workspace is called. 
+2. Add "export PATH=$PATH:~/ros_ws/src/loco/scripts/bash_scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros_ws" with whatever the path of your workspace is. 
 3. Open a new terminal or "source ~/.bashrc"
-4. Type in command (ex. "rosip")
+4. Type in command (ex. "cmk")
 
 Current set of scripts:
 
 * rosip : set ROS_MASTER_URI and ROS_IP
+* cmk : invokes catkin_make in workspace root (arguments optional, check file for instructions)
 
 _Helpful links_
 
