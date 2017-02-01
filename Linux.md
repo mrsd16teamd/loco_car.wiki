@@ -37,7 +37,7 @@ Utility scripts are currently in loco/scripts. To set them up:
 1. In loco/scripts, "chmod +x [script name]" to make them executable.
 2. Add "export PATH=$PATH:~/ros_ws/src/loco/scripts/bash_scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros_ws" with whatever the path of your workspace is. 
 3. Open a new terminal or "source ~/.bashrc"
-4. Type in command (ex. "cmk")
+4. Type in command (ex. "cmk"). Note - use ". rosip" or "source rosip" for setting ROS Master 
 
 Current set of scripts:
 
