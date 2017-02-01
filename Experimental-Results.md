@@ -23,6 +23,9 @@
 * friction coefficient (sliding): 0.4077
 * friction coefficient (peak): 0.4819
 * Rotational inertia (Yaw):
+   * Uniform Box Estimate: 0.01677293 ~ 0.0180173
+   * Experimental: 0.03589621 ~ 0.04654871
+   * CAD: ~ 0.015
 
 ### ESC Parameters
 **PWM signal - Real Velocity Relationship:** PWM = 20.08v + 1527.06
