@@ -13,6 +13,17 @@
 1/12 x 2.622kg x (0.255^2+0.175^2) = .020899525 [kg x m^2]
      * This value is probably larger than the actual value; this model assumes uniform mass distribution within this rectangular prism defined by the wheels, but most of the mass on the robot is concentrated in a smaller volume than that. Can improve estimate by making width, length smaller, or looking at CAD model.
 
+### Chassis Parameters (New Platform)
+
+* Wheelbase (front to rear wheels) = 0.257m
+* Wheel width = 0.164m 
+* Mass = 2350g
+* Front wheels to COM = 0.1203m
+* COM to rear wheels = 0.1367m
+* friction coefficient (sliding): 0.4077
+* friction coefficient (peak): 0.4819
+* Rotational inertia (Yaw):
+
 ### ESC Parameters
 **PWM signal - Real Velocity Relationship:** PWM = 20.08v + 1527.06
 
