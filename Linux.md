@@ -25,10 +25,7 @@ http://wiki.ros.org/ROS/NetworkSetup
 
 **Qt Creator**
 
-Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://www.ciencia-explicada.com/2014/12/ros-how-to-develop-catkin-packages-from-an-ide.html
-
-* https://github.com/ros-industrial/ros_qtc_plugin/wiki/1.-How-to-Install-(Users)
-* http://wiki.ros.org/IDEs#QtCreator
+Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://myzharbot.robot-home.it/blog/software/myzharbot-ros/qtcreator-ros/
 
 **Bash scripts**
 
