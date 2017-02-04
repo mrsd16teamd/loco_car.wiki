@@ -63,7 +63,7 @@ __Other pointers__
 * rosdep install --from-paths [path to WORKSPACE src] --ignore-src --rosdistro=[ROSDISTRO] -y (ex. rosdep install --from-paths src --ignore-src --rosdistro=indigo -y)
 * Another thing to do when getting cmake dependency errors: sudo apt-get install ros-indigo-[whatever package you didn't have, with underscores replaced with dashes]
 * Filter topics from ROS bags: rosbag filter manytopics.bag fewtopics.bag 'topic=="/topic1","/topic2","/topic3"'
-* Bag to CSV/Text: > rostopic echo -b file.bag -p /topic > filename.csv
+* Bag to CSV/Text: `rostopic echo -b file.bag -p /topic > filename.csv`
 
 **Issues**
 * AF_INET issue: http://answers.ros.org/question/163556/how-to-solve-couldnt-find-an-af_inet-address-for-problem/ 
