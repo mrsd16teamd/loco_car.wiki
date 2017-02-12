@@ -5,6 +5,8 @@ There is a loco-car repo for all the source code on our onboard computers.
 * In-depth explanation: https://codewords.recurse.com/issues/two/git-from-the-inside-out 
 * List of commands: https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html 
 * Guidelines for writing useful commit messages: http://chris.beams.io/posts/git-commit/
+* Setting up git: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+* Starting a new repo: http://kbroman.org/github_tutorial/pages/init.html
 
 To clone loco-car: git clone [loco-car.git] src 
 
