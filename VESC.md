@@ -65,7 +65,7 @@ rostopic pub -r 20 /commands/servo/position -- std_msgs/Float64 45
 **servo command value range is still unknown...**
 
 
-**WIP: Odom from VESC**
+**Getting odometry from the VESC**
 
 `roslaunch vesc_ackermann vesc_to_odom_node.launch`
 
@@ -77,20 +77,28 @@ Launch will fail, as we need to specify 5 rosparams:
 * wheelbase
 
 These can be set manually via CLI by running:  
-`rosparam set speed_to_erpm_gain -1800`
+`rosparam set speed_to_erpm_gain -1664`
 
-erpm gain of -1800 is what the VESC + MST is currently tuned for.
+erpm gain of -1664 is what the VESC + MST is currently tuned for.
 offset should be 0, may go back to investigate whether we can use this to account for steady-state error
 
 **TODO: set the rosparams from the .launch file, using a .xml list**
 
-once these params are set, the node should launch properly. The node publishes on the /odom topic a nav_msgs/Odometry message.
+once these params are set, the node should launch properly. The node publishes on the /odom_vesc topic a nav_msgs/Odometry message.
 
 If you echo it, it will be empty, until you publish on BOTH the /commands/motor/speed and /commands/servo/position topics.
 
-It will then publish a transform from /base_link to /odom.
+`rostopic echo /odom_vesc --noarr`
 
-`rostopic echo /odom --noarr`
+It will also publish a transform from base_link to the odom frame.
+
+
+**Steering Mapping**
+
+* steering_angle_to_servo_gain = 1
+* steering_angle_to_servo_offset = 0.22
+
+
 
 
 
