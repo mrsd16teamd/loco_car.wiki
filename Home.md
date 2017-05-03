@@ -9,4 +9,4 @@ Links to other important docs:
 * [Fall Validation Experiment](https://docs.google.com/document/d/1gC8pfST1nLFLTkz85IJjgxnMxyiar8WeWYsvLpGt53s/edit)
 * [Spring Validation Experiment](https://docs.google.com/document/d/12tEPfZPP7MEsmALAPEjjKomIWTsnlQNZ5pvhNm_zCV8/edit)
 * [Team Website] (http://mrsdprojects.ri.cmu.edu/2016teamd/)
-* [MRSD wiki](http://cmumrsdproject.wikispaces.com/) (our's is better :D )
+* [MRSD wiki](http://cmumrsdproject.wikispaces.com/) 
