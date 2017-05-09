@@ -1,21 +1,32 @@
 This is a compilation of notes on lectures and emails from Chris Baker on the topic of time. I highly recommend going through his slides on Robotic Software Systems. Some of it will go over your head on the first few passes, but there's a lot of good stuff in there. In our project, we didn't realize that time was so important for our project until almost 6 months after Chris had first given us the lecture.
 
+https://kazuotani14.github.io/images/mrsd_teamd_wiki/chris_baker_time.png
+
 At high vehicle speeds, consider latency (sensor physics, data link from sensor to computer). Sensors were in past, actuation will be in future. Timestamp everything! Vehicle/obstacle models must be predictive through time. Also have to consider time constant of vehicle dynamics.
+
 Motion planner (soft real-time constraints) -> Motor controller (hard real-time)
-	• “Plan to fail”. ex. at 10Hz, publish plan for next 5 seconds. 2.5s of normal operation, 2.5s of smooth stop
-		○ Fault rejects further commands until cleared
+
+* “Plan to fail”. ex. at 10Hz, publish plan for next 5 seconds. 2.5s of normal operation, 2.5s of smooth stop
+* Fault rejects further commands until cleared
+
 Also consider synchronization of sensors
+
 Beware of quantization issues with floating-point math in time -> always do math with relative times (ros time resets to zero every time system starts)
-email chris baker with questions about this
-ROS nodelets for speed? allows zero-copy passing of messages https://www.clearpathrobotics.com/assets/guides/ros/Nodelet%20Everything.html  
+
+ROS nodelets for speed? allows zero-copy passing of messages 
+
+(https://www.clearpathrobotics.com/assets/guides/ros/Nodelet%20Everything.html)
+
 “Driving is an intensely social experience.” Chris Baker (trust with people, system)
+
 Thresholds for smooth, fast, emergency braking: ~0.5g, 1g, 2g
-	• Initialization: for configurations/“parameter soup”, pick a single mechanism and stick with it. 
-		○ Should we have a more explicit “Initialize” routine?
-		○ Would it be better/more consistent to have all of our parameters, in here, i.e. dynamics model, PID gains, etc.?
-	• Runtime: “message/notification pump” that receives new data, passes to “handlers” that process data, notify status, send new updated commands, deal with periodic work (ex. ROS spin)
-		○ Must be able to respond to absence of valid data (periodic/timely data arrival is an implicit liveness indicator for your device)
-	• Cleanup: put device into a safe state, report “clean shutdown”
+
+* Initialization: for configurations/“parameter soup”, pick a single mechanism and stick with it. 
+   * Should we have a more explicit “Initialize” routine?
+   * Would it be better/more consistent to have all of our parameters, in here, i.e. dynamics model, PID gains, etc.?
+* Runtime: “message/notification pump” that receives new data, passes to “handlers” that process data, notify status, send new updated commands, deal with periodic work (ex. ROS spin)
+      *Must be able to respond to absence of valid data (periodic/timely data arrival is an implicit liveness indicator for your device)
+* Cleanup: put device into a safe state, report “clean shutdown”
 
 Recurrent theme in design patterns for robotics: Model-View-Controller architecture. Allows for layered designs, where one layer’s view is another layer’s model 
 * View
