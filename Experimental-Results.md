@@ -1,3 +1,7 @@
+This page is specific to our project. 
+
+We collected this data via CAD, physical experiments, and simulation. If you are implementing model-based control or planning, we recommend that you rigorously perform similar tasks to get a good dynamics model of your robot. 
+
 ### Chassis Parameters
 
 * Wheelbase (front to rear wheels) = 0.255m
@@ -33,7 +37,6 @@
 * Vmin = 0.3 m/s, Vmax = 2m/s (Tested Range)
 
 * [ESC speed test results](https://drive.google.com/drive/u/0/folders/0B9h_z3zQcjADY3ZsSXYyNl9vZ1E)
-
 
 Still need:
 
