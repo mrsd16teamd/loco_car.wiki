@@ -74,7 +74,7 @@ When using a motion planner that takes time to find a plan, we must somehow acco
 	
 3. Split your problem into trajectory planning and trajectory blending/optimization: you usually still start from some epoch in the future, but instead of just using the resulting plan verbatim, perform a blending or local optimization step with very predictable runtime once the plan is created.  This will have the added benefit of allowing you to compensate for drift from the previous plan that occurred while you were busy thinking.  Something like the following:
 
-`
+"""
 void replan()
 {
    const TimeStamp replanStart(getSynchronizedTime());
@@ -94,7 +94,7 @@ void replan()
    const Plan refinedPlan(refine(newPlan,afterPlanState,refineEpoch);
    emit(refinedPlan);
 }
-`
+"""
 
 In this case, you could actually just replan from "now", or even from your most recent state estimate and count on the refinement/blending process to glue things together "just in time".  This in turn would allow you to emit your plan as soon as it's ready, in turn shortening your latency stackup in the case of novel sensor data that drastically affects your trajectory.  The tradeoff here is the intense juggling act, and the plethora of opportunities to get yourself thoroughly confused about "then", "now" and "when.
 
