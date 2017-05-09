@@ -18,9 +18,9 @@ _Troubleshooting_
 _General workflow (w/ git cola)_
 Git cola is a GUI that lets you see diffs, status of files, and enter commit messages. It's useful if you're new to git and/or want to read through diffs quickly. 'sudo apt-get git-cola' to install. 
 * Make some changes in repo directory
-* 'git cola' to see all changes, review and double click changes that you want to commit
+* `git cola` to see all changes, review and double click changes that you want to commit
 * Enter commit message (should reflect main idea of changes that were made), hit commit
-* 'git push' to push to remote repo
+* `git push` to push to remote repo
 
 _Workflow with only terminal: replace steps 3 and 4 with:_
 
@@ -28,14 +28,14 @@ Git status to check changed/added files, git add [filename] or git add *  to sta
 
 
 **Commonly used commands**  
-* git clone [repo url] : download repo contents to local machine
-* git checkout -b [branch name] : Make new branch (usually for testing features)
-* git checkout [branch name] : Ex. git checkout master 
+* `git clone [repo url]` : download repo contents to local machine
+* `git checkout -b [branch name]` : Make new branch (usually for testing features)
+* `git checkout [branch name]` : Ex. git checkout master 
      * Switch branches. Usually git doesn’t let you do this if you have uncommitted changes 
-* git status : check status of current repo
-* git branch -d [branch name] : delete branch locally
-* git merge [branch1] : merges branch1 into current branch
-* gitk : to show history of commits, branches (if you don't have this, sudo apt-get install gitk)
+* `git status` : check status of current repo
+* `git branch -d [branch name]` : delete branch locally
+* `git merge [branch1]` : merges branch1 into current branch
+* `gitk` : show history of commits, branches (if you don't have this, sudo apt-get install gitk)
 
 -------
 There is a loco-car repo for all the source code on our onboard computers. 
