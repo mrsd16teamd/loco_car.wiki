@@ -1,26 +1,4 @@
-##Simple Kinematic Model	
-* https://www.mathworks.com/matlabcentral/fileexchange/54852-simple-2d-kinematic-vehicle-steering-model-and-animation
-* This is a simple bicycle model, assume constant speed, no wheel slip, does not consider CoG, inertia or friction
-* Translate steering angle δ to heading angle ψ and terrain frame coordinates
-
-##Dynamic Model
+## Vehicle Dynamics Model
 * https://github.com/mrsd16teamd/loco_simulation
-* Modeled based on https://drive.google.com/drive/u/1/folders/0B_OMcWEb-tALVHlQTy1saU1zakU
-* _original follows closely with the formulas in the paper, _accurate reversed the simplification made in the original model. _accurate is more reliable in terms of avoiding division by zero, should also be more accurate.
-* The model is a state-space model. The states variables are [β, r, Ux]. β is the angle between Vcog and the heading of the vehicle. r is the yaw rate of the vehicle. Ux is the longitude component of the vehicle's velocity. The model also takes in some physical parameters such as friction coefficient, vehicle mass, cornering stiffness.
-* At this point, the inputs to this model are throttle (force in Newton), and steering angle (in rad). Throttle force is only applied on the rear wheels. Note this is also a bicycle model, cornering stiffness, throttle forces should be twice the value of a single wheel.
-* The animation function is ported in from the simple kinematics model.
-* Concern about this model:
-    * The vehicle will only lose speed when drifting, meaning it's not considering rolling friction, mechanical friction, air drag.
-
-* To run the model:
-    1. run setup.m to initialize parameters and initial state
-    2. open _accurate.slx
-    3. run model
-
-##Gazebo Simulation
-* Modified based on MIT racecar simulator.
-    1. Model Gazebo world based on our lab space
-    2. Dettach racecar package from using simulator
-    3. Modified servo_command.py to work with our ROS setup
-    4. Created launch file for integrating simulation with other subsystems
+* Modeled based on studies in vehicle dynamics under drifting found [here](https://ddl.stanford.edu/sites/default/files/2013_Thesis_Hindiyeh_Dynamics_and_Control_of_Drifting_in_Automobiles.pdf) and [here](https://ddl.stanford.edu/sites/default/files/2011_Thesis_Beal_Applications_of_Model_Predictive_Control_to_Vehicle_Dynamics_for_Active_Safety_and_Stability.pdf). Some modifications are made to account for large sliding angles involved in our project
+* Parameters are acquired from empirical system identification experiments of our 1/10 scale RC-car, such as breaking distance, incremental steering trajectory matching, etc
