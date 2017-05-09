@@ -23,9 +23,10 @@ UPDATE: use robot_localization instead.
 IMU odometry publisher (abandoned, for now) is in imu_odom/src/imu_odometry_publisher.cpp 
 
 __Robot_localization__
-Ekf node
-Subscribes to tf, imu
-Published nav_msgs/Odometry 
+
+Ekf node:, subscribes to tf, imu
+
+Publishes nav_msgs/Odometry 
 
 __TF__
 * Writing a tf broadcaster: http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B) 
