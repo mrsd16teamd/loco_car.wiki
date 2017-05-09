@@ -15,8 +15,13 @@ When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.y
 
 
 ##Hector SLAM
+
 http://wiki.ros.org/hector_slam?distro=indigo 
+
+If you want to make a 2D map from Lidar, this is the fastest way to get up and running. Hector SLAM does not require odometry from other sensors - it works purely by scan-matching.
+
 For setup, I mainly followed this: https://hackaday.io/project/7284-oscar-omni-service-cooperative-assistant-robot/log/26164-first-foray-into-ros 
+
 Make sure to set up a tf static transform between base_frame and laser. (0 0 0 0 0 0) works for now. 
 I also changed odom_frame = default nav to odom_frame = default base_footprint
  
