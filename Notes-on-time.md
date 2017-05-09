@@ -66,44 +66,13 @@ Algorithm vs program
    * With glue approach, can test algorithm separately
    * Glue will gather system data, inject into algorithm, run it, publish results, handle errors
 
+When using a motion planner that takes time to find a plan, we must somehow account for the fact that the plan was generated using information from the past. The general approach for this is to predict where the robot will be when the planning is done, and tell the plan to assume it will start from there. Strategies for picking the replanning epoch vary in the details, but generally take one of three forms:
+
+1.  Pick a hard number in the future, typically empirically derived from "how long the planning cycle usually takes", and hope for the best.  While simplistic, this satisfies 90+% of use cases and is easily adjustible.
 	
+2. Reframe your planning problem as an "anytime" or "optimization" problem, and process for an explicit amount of time.  That is, check the clock as part of your definition of "done" and return the best answer you were able to find within that fixed amount of time.  The problem is that not all planning problems submit themselves to an anytime approach, though for most driving situations, you could prioritize the nominal (keep driving straight) and extreme-exceptional (swerve maneuvers, hard stops, etc.) cases, then fill in the space between as time permits. This is more or less the approach we took for the Urban Challenge.
 	
-	
-	
-	
-	Email:
-	Sorry for the lag in response: I haven't been keeping up with my NREC
-	email particularly well recently.
-	
-	For your question: you are looking in the right direction, that you
-	must initialize replanning from some point and assumed state in the
-	future 
-	
-	Strategies for picking the replanning epoch vary in the details, but
-	generally take one of three forms:
-	 1 - Pick a hard number in the future, typically empirically derived
-	from "how long the planning cycle usually takes", and hope for the
-	best.  While simplistic, this satisfies 90+% of use cases and is easily
-	adjustible.
-	
-	 2 - Reframe your planning problem as an "anytime" or "optimization"
-	problem, and process for an explicit amount of time.  That is, check
-	the clock as part of your definition of "done" and return the best
-	answer you were able to find within that fixed amount of time.  The
-	problem is that not all planning problems submit themselves to an
-	anytime approach, though for most driving situations, you could
-	priortize the nominal (keep driving straight) and extreme-exceptional
-	(swerve maneuvers, hard stops, etc.) cases, then fill in the space
-	between as time permits.  This is more or less the approach we took for
-	the Urban Challenge.
-	
-	 3 - Split your problem into trajectory planning and trajectory
-	blending/optimization: you usually still start from some epoch in the
-	future, but instead of just using the resulting plan verbatim, perform
-	a blending or local optimization step with very predictable runtime
-	once the plan is created.  This will have the added benefit of allowing
-	you to compensate for drift from the previous plan that occurred while
-	you were busy thinking.  Something like the following:
+3. Split your problem into trajectory planning and trajectory blending/optimization: you usually still start from some epoch in the future, but instead of just using the resulting plan verbatim, perform a blending or local optimization step with very predictable runtime once the plan is created.  This will have the added benefit of allowing you to compensate for drift from the previous plan that occurred while you were busy thinking.  Something like the following:
 	
 	  void replan()
 	  {
@@ -133,9 +102,4 @@ Algorithm vs program
 	affects your trajectory.  The tradeoff here is the intense juggling
 	act, and the plethora of opportunities to get yourself thoroughtly
 	confused about "then", "now" and "when.
-	
-	Anyway, I hope this helps.  Let me know if you have follow-up
-	questions.  If they are urgent, use my andrew email (cbaker@andrew.cmu.
-	edu).
-	
-	-ChrisR
+
