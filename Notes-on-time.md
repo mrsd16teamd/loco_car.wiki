@@ -1,6 +1,6 @@
 This is a compilation of notes on lectures and emails from Chris Baker on the topic of time. I highly recommend going through his slides on Robotic Software Systems. Some of it will go over your head on the first few passes, but there's a lot of good stuff in there. In our project, we didn't realize that time was so important for our project until almost 6 months after Chris had first given us the lecture.
 
-https://kazuotani14.github.io/images/mrsd_teamd_wiki/chris_baker_time.png
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/chris_baker_time.png)
 
 At high vehicle speeds, consider latency (sensor physics, data link from sensor to computer). Sensors were in past, actuation will be in future. Timestamp everything! Vehicle/obstacle models must be predictive through time. Also have to consider time constant of vehicle dynamics.
 
@@ -33,49 +33,38 @@ Recurrent theme in design patterns for robotics: Model-View-Controller architect
    * Clients that use
    * User interfaces
    * “higher level” controllers
-	• Controllers
-		○ rules that govern
-		○ sense-plan-act
-	• Models
-		○ stuff that is
-		○ perception data
-		○ state of universe, or simulation
+* Controllers
+   * rules that govern
+   * sense-plan-act
+* Models
+   * stuff that is
+   * perception data
+   * state of universe, or simulation
 	
-	In a flow diagram showing software architecture
-	• boxes could be:
-		○ classes, programs, libraries
-	• lines could be:
-		○ method calls, global variables, messages
+In a flow diagram showing software architecture
+* boxes could be:
+   * classes, programs, libraries
+* lines could be:
+   * method calls, global variables, messages
 	
-	Subtleties of time
-	• At high vehicle speeds, consider latency (sensor physics, data link from sensor to computer). Sensors were in past, actuation will be in future. 
-		○ Timestamp everything! 
-			§ Schedule command outputs to compensate for controller latency
-		○ Vehicle/obstacle models must be predictive through time. 
-		○ Also have to consider time constant of vehicle dynamics.
-	• Motion planner (soft real-time constraints) -> Motor controller (hard real-time)
-	• “Plan to fail”. ex. at 10Hz, publish plan for next 5 seconds. 2.5s of normal operation, 2.5s of smooth stop
-		○ In our case, could just append a zero command to end of each trajectory?
-		○ Fault rejects further commands until cleared
+State management: want clarity and enforcement of rules for who owns, sees, alters the state
+* const expressions to control changing
+* Singleton (use static members) to control replication
 	
-	State management: want clarity and enforcement of rules for who owns, sees, alters the state
-	• const expressions to control changing
-	• Singleton (use static members) to control replication
+Observer (publish/subscribe) pattern
+* Pros
+   * Anonymity/decoupling
+   * No polling latency
+   * Very low overhead
+* Cons
+   * Debugging complex notification patterns
+   * Cycles = Notification storms
 	
-	Observer (publish/subscribe) pattern
-	• Pros
-		○ Anonymity/decoupling
-		○ No polling latency
-		○ Very low overhead
-	• Cons
-		○ Debugging complex notification patterns
-		○ Cycles = Notification storms
-	
-	Algorithm vs program
-	• Instead of having ex. a ros node directly embody/implement an algorithm, let another node be the glue between algorithm and ros node
-		○ direct embodiment “locks in” to infrastructure, and requires full system to test
-		○ With glue approach, can test algorithm separately
-			§ Glue will gather system data, inject into algorithm, run it, publish results, handle errors
+Algorithm vs program
+* Instead of having ex. a ros node directly embody/implement an algorithm, let another node be the glue between algorithm and ros node
+   * Direct embodiment “locks in” to infrastructure, and requires full system to test
+   * With glue approach, can test algorithm separately
+   * Glue will gather system data, inject into algorithm, run it, publish results, handle errors
 
 	
 	
