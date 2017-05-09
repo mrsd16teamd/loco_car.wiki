@@ -1,4 +1,4 @@
-###Navigation stack
+__Navigation stack__
 * Useful reference for frame conventions (odom, map, etc.): http://www.ros.org/reps/rep-0105.html#coordinate-frames 
 * Confused about map, odom frames? http://answers.ros.org/question/222567/specific-odom-frame-responsibility/ 
 * http://wiki.ros.org/navigation/Tutorials/RobotSetup/Odom (this tutorial for odometry_publisher)
@@ -18,18 +18,16 @@ Need to give it:
 Nav stack maintains a local costmap independent of mapping, based on laser scans. Set ray-trace distance larger than obstacle detection distance. 
 
 Robot_pose_ekf provides fusion of odometry data between wheel odometry (or scanmatch odometry) and imu readings. For the correction step, they use difference between predictions instead of an absolute correction step. 
+UPDATE: use robot_localization instead. 
 
 IMU odometry publisher (abandoned, for now) is in imu_odom/src/imu_odometry_publisher.cpp 
 
-**Robot_pose_ekf**
+__Robot_localization__
+Ekf node
+Subscribes to tf, imu
+Published nav_msgs/Odometry 
 
-Used to construct a better estimate of odometry from multiple odometry sensors. 
-Tutorial: https://chidambaramsethu.wordpress.com/2013/07/15/a-beginners-guide-to-the-the-ros-robot_pose_ekf-package/ 
-Remap /imu_data subscription topic? 
-Published nav_msgs/Odometry: http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html 
-Only uses IMU to get orientation vector -> this won’t work for pure IMU integration 
-
-###TF
+__TF__
 * Writing a tf broadcaster: http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20(C%2B%2B) 
 * For error “plugin not found”: http://answers.ros.org/question/91231/rqt-plugin-not-listedfound-in-list-returned-by-rqt-list-plugins/?answer=91386#post-id-91386 
 
@@ -51,18 +49,12 @@ Overall navigation stack architecture:
 
 ![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/navstack2.png)
 
-
-###Robot_localization
-Ekf node
-Subscribes to tf, imu
-Published nav_msgs/Odometry 
-
-###Notes from 'Learning ROS' book###
+__Notes from 'Learning ROS' book__
 * global navigation is used to create paths for a goal in the map or a far-off distance
 * local navigation is used to create paths in the nearby distances and avoid obstacles; for example, a sqquare window of 4x4 meters around the robot
 * separate costmaps for global and local navigation, with parameters editables in costmap_common_params.yaml, global_costmap_params.yaml, local_costmap_params.yaml
 
-###teb_local_planner
+__teb_local_planner__
 * Source code: https://github.com/rst-tu-dortmund/teb_local_planner
 * Tutorial source code: https://github.com/rst-tu-dortmund/teb_local_planner_tutorials
 * input: /odom, /scan, /tf, /map; output: /cmd_vel
