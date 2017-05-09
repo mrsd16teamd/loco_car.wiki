@@ -1,4 +1,6 @@
-###MATLAB w/ ROS
+A Mathworks representative came to CMU to give a tutorial on their Robotic Systems Toolbox, these are notes that we took there. We used some of these tools to publish test control sequences on the robot, record data for analysis in matlab, and run system identification tests. 
+
+__MATLAB w/ ROS__
 
 * Can run ROS master on MATLAB Windows/Mac without a VM
 * Use rosrate(rate) in matlab to synchronize with ROS time.
