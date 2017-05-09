@@ -14,7 +14,7 @@ When launching AMCL: rosrun map_server map_server $(find loco)/launch/maps/lab.y
 
 
 
-##Hector SLAM
+_Hector SLAM_
 
 http://wiki.ros.org/hector_slam?distro=indigo 
 
