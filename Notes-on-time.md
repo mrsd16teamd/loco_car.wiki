@@ -16,12 +16,12 @@ Thresholds for smooth, fast, emergency braking: ~0.5g, 1g, 2g
 	• Runtime: “message/notification pump” that receives new data, passes to “handlers” that process data, notify status, send new updated commands, deal with periodic work (ex. ROS spin)
 		○ Must be able to respond to absence of valid data (periodic/timely data arrival is an implicit liveness indicator for your device)
 	• Cleanup: put device into a safe state, report “clean shutdown”
-	
-	Recurrent theme in design patterns for robotics: Model-View-Controller architecture. Allows for layered designs, where one layer’s view is another layer’s model 
-	• View
-		○ Clients that use
-		○ User interfaces
-		○ “higher level” controllers
+
+Recurrent theme in design patterns for robotics: Model-View-Controller architecture. Allows for layered designs, where one layer’s view is another layer’s model 
+* View
+   * Clients that use
+   * User interfaces
+   * “higher level” controllers
 	• Controllers
 		○ rules that govern
 		○ sense-plan-act
