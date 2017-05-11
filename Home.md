@@ -5,7 +5,7 @@ For more information on the project, see: http://mrsdprojects.ri.cmu.edu/2016tea
 See the code section of this repo for all the code that was in our ROS workspace.
 
 ----------
-Some of our notes were specific to our project; those points have been moved to the bottom of each section.
+Some of our notes were specific to our project. Those points have been moved to the bottom of each section.
 
 Links to other important docs:
 * [Trello board](https://trello.com/b/Q59vP6rA/project-tasks-team-loco)
