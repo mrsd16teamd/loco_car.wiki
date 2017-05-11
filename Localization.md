@@ -1,16 +1,4 @@
-__AMCL (part of the navigation stack)__
-
-http://wiki.ros.org/amcl 
-
-AMCL requires a known map: To make one, run gmapping or hector slam, then “rosrun map_server map_saver” to save the map to a yaml and pgm. http://wiki.ros.org/map_server 
-
-When launching AMCL: "rosrun map_server map_server your_map.yaml" to load the map.
-
-_Launching AMCL_
-1. SSH into Jetson, set up ROS_MASTER_URI, ROS_IP on Jetson and local machine
-2. On Jetson: _roslaunch loco amcl.launch_
-3. On local machine: _roslaunch loco rviz.launch_ (Launches rviz with config file to visualize AMCL stuff. This assumes that you have the latest loco_car repo on your computer)
-4. Give it an initial pose estimate in rviz by clicking '2D pose estimate' on top toolbar and telling it approximately where it is. The localization estimate should converge after some movement.
+We used a Hokuyo 2D lidar for localization in our project. This page contains pointers for running some of the third-party ROS packages available for this purpose.
 
 __Hector SLAM__
 
@@ -36,6 +24,20 @@ To publish odometry from Hector SLAM, set parameter “pub_odometry” to “tru
 
 http://answers.ros.org/question/104966/using-hector-mapping-for-odometry-with-amcl-for-localization-in-a-pre-given-map/ 
 
+
+__AMCL (part of the navigation stack)__
+
+http://wiki.ros.org/amcl 
+
+AMCL requires a known map: To make one, run gmapping or hector slam, then “rosrun map_server map_saver” to save the map to a yaml and pgm. http://wiki.ros.org/map_server 
+
+When launching AMCL: "rosrun map_server map_server your_map.yaml" to load the map.
+
+_Launching AMCL_
+1. SSH into Jetson, set up ROS_MASTER_URI, ROS_IP on Jetson and local machine
+2. On Jetson: _roslaunch loco amcl.launch_
+3. On local machine: _roslaunch loco rviz.launch_ (Launches rviz with config file to visualize AMCL stuff. This assumes that you have the latest loco_car repo on your computer)
+4. Give it an initial pose estimate in rviz by clicking '2D pose estimate' on top toolbar and telling it approximately where it is. The localization estimate should converge after some movement.
 
 __Canonical Scan Matcher__
 ROS package laser_scan_matcher: http://wiki.ros.org/laser_scan_matcher 
