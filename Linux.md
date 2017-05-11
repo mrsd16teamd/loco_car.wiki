@@ -1,15 +1,9 @@
-**Passwords**
-* Odroid: odroid 
-* Jetson TK1: ubuntu 
-* Jetson TX1: ubuntu
+Much of this was project-specific notes on system configuration on our robot. However, the general steps that we took should apply to most projects. Some of the things we did were:
 
-Router website: 192.168.1.1
-Password: loco_car
-
-**Hostnames** (bound to change)
-* Jetson TK1: tegra-ubuntu
-* Jetson TX1: tx1
-* Odroid: loco-odroid
+* Set up our own router in the lab, and set a static IP and hostname for each of the robots
+* Use terminator (easy multi-terminal)
+* Set up bash scripts for common commands (ex. catkin_make, updating system clock, ROS master stuff). Some examples of this are in loco/bash in our code. 
+* udev rules for all of our sensors
 
 **Connecting to Jetson**
 
@@ -26,20 +20,6 @@ http://wiki.ros.org/ROS/NetworkSetup
 **Qt Creator**
 
 Qt Creator is an IDE. You can set it up with your catkin workspace by following the directions here: http://myzharbot.robot-home.it/blog/software/myzharbot-ros/qtcreator-ros/
-
-**Bash scripts**
-
-Utility scripts are currently in loco/scripts. To set them up:
-
-1. In loco/scripts, "chmod +x [script name]" to make them executable.
-2. Add "export PATH=$PATH:~/ros_ws/src/loco/scripts/bash_scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros_ws" with whatever the path of your workspace is. 
-3. Open a new terminal or "source ~/.bashrc"
-4. Type in command (ex. "cmk"). Note - use ". rosip" or "source rosip" for setting ROS Master 
-
-Current set of scripts:
-
-* rosip : set ROS_MASTER_URI and ROS_IP
-* cmk : invokes catkin_make in workspace root (arguments optional, check file for instructions)
 
 _Helpful links_
 
@@ -88,17 +68,43 @@ Read jetsonhacks.com for lots of info
      * -r to compare recursively
      * Meld is a GUI for this: http://meldmerge.org/
 
-**Wifi settings on odroid, if it doesn’t connect on boot**
-![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/odroid_wifi.png)
-
 **udev rules**
 Follow instructions laid out here:
 https://www.clearpathrobotics.com/2015/01/udev/
 
+--------
+**Passwords**
+* Odroid: odroid 
+* Jetson TK1: ubuntu 
+* Jetson TX1: ubuntu
+
+Router website: 192.168.1.1
+Password: loco_car
+
+**Hostnames** (bound to change)
+* Jetson TK1: tegra-ubuntu
+* Jetson TX1: tx1
+* Odroid: loco-odroid
+
+**udev** 
 Currently we have the following mappings:
 imu -> /dev/imu
 vesc -> /dev/vesc
 USB hokuyo lidar -> /dev/hokuyo
 teensy -> /dev/teensy
 
+**Wifi settings on odroid, if it doesn’t connect on boot**
+![](https://kazuotani14.github.io/images/mrsd_teamd_wiki/odroid_wifi.png)
 
+**Bash scripts**
+
+Utility scripts are currently in loco/scripts. To set them up:
+
+1. In loco/scripts, "chmod +x [script name]" to make them executable.
+2. Add "export PATH=$PATH:~/ros_ws/src/loco/scripts/bash_scripts" to bottom of _~/.bashrc_. Make sure to replace "/ros_ws" with whatever the path of your workspace is. 
+3. Open a new terminal or "source ~/.bashrc"
+4. Type in command (ex. "cmk"). Note - use ". rosip" or "source rosip" for setting ROS Master 
+Current set of scripts:
+
+* rosip : set ROS_MASTER_URI and ROS_IP
+* cmk : invokes catkin_make in workspace root (arguments optional, check file for instructions)
