@@ -24,7 +24,7 @@ Git cola is a GUI that lets you see diffs, status of files, and enter commit mes
 
 _Workflow with only terminal: replace steps 3 and 4 with:_
 
-Git status to check changed/added files, git add [filename] or git add *  to stage files, git commit -m ‘[commit message’
+`git status` to check changed/added files, `git add [filename]` or `git add .`  to stage files, `git commit -m ‘[commit message’` to commit
 
 
 **Commonly used commands**  
