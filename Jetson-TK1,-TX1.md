@@ -1,3 +1,4 @@
+These are some notes we took while setting up our Nvidia Jetson boards.
 
 Check current Linux4Tegra version:
 `head -n 1 /etc/nv_tegra_release`
