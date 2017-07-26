@@ -4,7 +4,7 @@ For more information on the project, see: http://mrsdprojects.ri.cmu.edu/2016tea
 
 See the code section of this repo for all the code that was in our ROS workspace.
 
-You may also be interested in the [BARC project](http://www.barc-project.com/) from UC Berkeley's MPC Lab. They build a similar platform and implement their controller using Julia and Ipopt for a clean, simple formulation.
+You may also be interested in the [BARC project](http://www.barc-project.com/) from UC Berkeley's MPC Lab. They build a similar platform and implement their controller using Julia and JuMP for a clean, simple formulation of MPC.
 
 ** 
 
