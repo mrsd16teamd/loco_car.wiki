@@ -13,6 +13,7 @@ This is page contains a collection of links that we found useful during our proj
 	* Slides <http://www.matthewpeterkelly.com/tutorials/trajectoryOptimization/cartPoleCollocation.svg#frame1089>
 	* Awesome talk based on the slides: <https://www.youtube.com/watch?v=wlkRYMVUZTs>
     * Emo Todorov lecture slides: <http://homes.cs.washington.edu/~todorov/courses/amath579/Intro.pdf>
+    * Zico Kolter's lecture on MPC: [video](https://www.youtube.com/watch?v=1nfl6OM32-4&hd=1), [slides](http://www.cs.cmu.edu/~zkolter/course/15-884/control_stoch.pdf)
 * Obstacle detection/avoidance: <https://www.youtube.com/watch?v=8RbD4X8y65A>
 * RL
     * “Reinforcement learning in robotics: A survey” Peters, Kober 2015
